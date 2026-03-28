@@ -1,0 +1,48 @@
+code,name,units,seasons,prerequisites,corequisites,has_credit,first_year,mcs_gened,not_last_semester,force_semester,allowed_semesters
+03-125,Evolution,9,Fa,,,0,0,1,0,1,12345678
+05-318,Human AI Interaction,12,SpFa,,,0,0,0,0,0,12345678
+07-280,Artificial Intelligence & Machine Learning I,12,SpFa,15-122|21-241|21-128,21-122|36-218,0,0,0,0,0,12345678
+07-380,Artificial Intelligence & Machine Learning II,12,SpFa,15-122|21-128|36-218|21-241,,0,0,0,0,0,5678
+11-442,Search Engines,9,SpFa,36-218|15-210|15-213|21-241,,0,0,0,0,0,345678
+15-112,Fundamentals of Programming,12,,,,1,0,0,0,0,12345678
+15-122,Principles of Imperative Computation,12,SpSuFa,15-112,15-112|21-128,0,0,1,0,0,12345678
+15-150,Principles of Funcional Programming,12,SpSuFa,21-128|15-112,,0,0,0,0,3,12345678
+15-210,Parallel and Sequential Data Structures and Algorithms,12,SpFa,15-122|15-150,,0,0,0,0,0,12345678
+15-213,Introduction to Computer Systems,12,SpSuFa,15-122,,0,0,0,0,0,12345678
+15-251,Great Ideas in Theoretical Computer Science,12,SpFa,15-122|21-128,,0,0,1,0,0,12345678
+15-386,Neural Computation,9,Sp,15-122|21-122,,0,0,0,0,0,12345678
+21-120,Differential and Integral Calculus,10,,,,1,0,0,0,0,12345678
+21-122,Integration and Approximation,10,,,,1,0,0,0,0,12345678
+21-128,Mathematical Concepts and Proofs,12,Fa,,21-120,0,0,0,0,1,12345678
+21-201,Undergraduate Colloquium,1,SpFa,,,0,0,0,0,3,12345678
+21-241,Matrices and Linear Transformations,11,SpSuFa,,,0,0,0,0,1,12345678
+21-259,Calculus in Three Dimensions,10,SpSuFa,,21-122,0,0,0,0,0,12345678
+21-260,Differential Equations,9,SpSuFa,21-122,,0,0,0,0,0,12345678
+21-270,Introduction to Mathematical Finance,9,Sp,21-120,,0,0,0,0,0,12345678
+21-292,Operations Research I,9,Sp,21-122|21-241|15-251,,0,0,0,0,0,12345678
+21-295,Putnam Seminar,3,Fa,,,0,0,0,0,1,12345678
+21-369,Numerical Methods,12,SpFa,15-112|21-259|21-241|21-260,,0,0,0,0,0,12345678
+21-393,Operations Research II,9,Fa,15-251|21-292,,0,0,0,0,0,12345678
+33-121,Physics I for Science Students,12,SpFa,,21-120,0,0,1,0,0,12345678
+36-200,Reasoning with Data,9,,,,1,0,0,0,0,12345678
+36-218,Probability Theory for Computer Scientists,9,SpFa,21-120,,0,0,0,0,0,12345678
+36-226,Introduction to Statistical Inference,9,SpSu,36-218,,0,0,0,0,0,12345678
+36-401,Modern Regression,9,SpFa,36-218|21-241,,0,0,0,0,0,12345678
+36-402,Advanced Methods for Data Analysis,9,Sp,36-401,,0,0,0,0,0,12345678
+36-410,Introduction to Probability Modeling,9,Sp,36-218,,0,0,0,0,0,12345678
+38-101,EUREKA!: Discovery and Its Impact,6,Fa,,,0,1,0,0,1,12345678
+38-110,ENGAGE in Service,1,SpSuFa,,,0,0,0,0,7,12345678
+38-220,ENGAGE in the Arts,2,SpSuFa,,,0,0,0,0,7,1234567
+38-230,ENGAGE in Wellness: Looking Inward,1,Sp,,,0,0,0,0,0,34
+38-330,ENGAGE in Wellness: Looking Outward,1,SpFa,,,0,0,0,0,0,56
+38-430,ENGAGE in Wellness: Looking Forward,1,SpFa,,,0,0,0,0,0,78
+70-122,Introduction to Accounting,9,SpSuFa,,,0,0,0,0,0,12345678
+73-102,Principles of Microeconomics,9,SpSuFa,,,0,0,0,0,0,12345678
+73-103,Principles of Macroeconomics,9,SpFa,73-102,,0,0,0,0,0,12345678
+73-240,Intermediate Macroeconomics,9,SpFa,73-102|73-103|21-259,,0,0,0,0,0,12345678
+76-107,Writing about Data,9,SpFa,,,0,1,0,0,2,12345678
+57-209,The Beatles,6,SpFa,,,0,0,0,0,0,12345678
+57-480,History of Black American Music,6,Fa,,,0,0,0,0,1,12345678
+80-249,"AI, Society and Humanity",9,Fa,,,0,0,0,0,0,12345678
+85-213,Human Information Processing and Artificial Intelligence,9,Fa,15-122,,0,0,0,0,0,12345678
+99-101,Core@CMU,3,SpFa,,,0,1,0,0,1,12345678
